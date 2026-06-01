@@ -1,0 +1,94 @@
+[
+  {
+    "id": "basic_shell",
+    "name": "Basic Shell",
+    "damage": 25,
+    "radius": 45,
+    "speedMultiplier": 1.0,
+    "category": "Standard",
+    "description": "Reliable balanced shot with average damage and blast radius.",
+    "unlockDefault": true
+  },
+  {
+    "id": "heavy_bomb",
+    "name": "Heavy Bomb",
+    "damage": 42,
+    "radius": 65,
+    "speedMultiplier": 0.75,
+    "category": "Explosive",
+    "description": "Slow heavy round with a large blast radius.",
+    "unlockDefault": true
+  },
+  {
+    "id": "needle_shot",
+    "name": "Needle Shot",
+    "damage": 55,
+    "radius": 22,
+    "speedMultiplier": 1.35,
+    "category": "Precision",
+    "description": "Fast precision shell with high direct-hit damage but a tiny explosion.",
+    "unlockDefault": true
+  },
+  {
+    "id": "cluster_burst",
+    "name": "Cluster Burst",
+    "damage": 16,
+    "radius": 30,
+    "speedMultiplier": 0.95,
+    "category": "Multi-hit",
+    "description": "Placeholder cluster round that behaves as a medium splash weapon.",
+    "unlockDefault": true
+  },
+  {
+    "id": "wind_cutter",
+    "name": "Wind Cutter",
+    "damage": 30,
+    "radius": 35,
+    "speedMultiplier": 1.2,
+    "category": "Wind",
+    "description": "A streamlined shell less affected by wind.",
+    "windResistance": 0.4,
+    "unlockDefault": true
+  },
+  {
+    "id": "storm_mortar",
+    "name": "Storm Mortar",
+    "damage": 35,
+    "radius": 55,
+    "speedMultiplier": 0.65,
+    "category": "Arc",
+    "description": "Launches high and drops steeply, useful for hitting targets behind hills.",
+    "arcBoost": 1.3,
+    "unlockDefault": true
+  },
+  {
+    "id": "flare_round",
+    "name": "Flare Round",
+    "damage": 18,
+    "radius": 75,
+    "speedMultiplier": 1.0,
+    "category": "Utility",
+    "description": "Low damage but huge blast radius. Useful for easy hits.",
+    "unlockDefault": true
+  },
+  {
+    "id": "rail_slug",
+    "name": "Rail Slug",
+    "damage": 70,
+    "radius": 12,
+    "speedMultiplier": 1.6,
+    "category": "High Risk",
+    "description": "Extremely fast and powerful but requires very accurate aiming.",
+    "unlockDefault": true
+  },
+  {
+    "id": "melt_laser",
+    "name": "Melt Beam",
+    "damage": 8,
+    "radius": 14,
+    "speedMultiplier": 1.0,
+    "category": "Energy",
+    "description": "Short-range beam that slowly melts terrain into magma. Low damage per tick; best used for carving cover, not finishing tanks.",
+    "unlockDefault": true
+  }
+]

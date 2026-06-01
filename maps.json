@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sky_ridge",
+    "name": "Sky Ridge",
+    "size": "Medium",
+    "windMultiplier": 1.0,
+    "terrainStyle": "rolling hills",
+    "feature": "Grass boulders",
+    "description": "Balanced rolling hills dotted with grass-topped boulders for cover."
+  },
+  {
+    "id": "dust_valley",
+    "name": "Dust Valley",
+    "size": "Large",
+    "windMultiplier": 1.4,
+    "terrainStyle": "wide sand dunes",
+    "feature": "Soft, easy to dig",
+    "description": "Long sightlines across deep sand with strong, swirling wind."
+  },
+  {
+    "id": "frozen_peak",
+    "name": "Frozen Peak",
+    "size": "Small",
+    "windMultiplier": 0.75,
+    "terrainStyle": "icy ridges",
+    "feature": "Snow-capped peaks",
+    "description": "Snowy peaks and soft ridges with calmer wind and tight quarters."
+  }
+]
